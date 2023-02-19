@@ -67,17 +67,22 @@ If legacy/adventure hex is enabled:
 
 Values: `bold`, `underlined` (or `underline`), `italics` (or `italic`), `strikethrough`, `obfuscated`
 
-`[decoration:<decoration name>]` examples:
-- `[decoration:bold]`
-- `[decoration:underline]`
-- `[decoration:italic]`
+`[<decoration name>:<true/on/false/off>]` examples:
+- `[bold:true]`
+- `[underline:on]`
+- `[italic:on]`
+- `[bold:off]`
+- `[underline:false]`
+- `[italic:off]`
 
-Or without the `decoration:` prefix, examples:
-- `[bold]`
-- `[underline]`
-- `[italic]`
+If no value is specified after a `:` the decoration will be removed, example: `[bold:on]bold[bold] normal`
 
-Repeating the decoration will reset it, example: `[bold]bold[bold] normal`
+Full examples:
+- `[bold:on]bold[bold] normal`
+- `[bold:true]bold[bold] normal`
+- `[bold:on]bold[bold:off] normal`
+- `[bold:true]bold[bold:false] normal`
+- `[bold:true]bold[bold:off] normal`
 
 ### Click events
 
