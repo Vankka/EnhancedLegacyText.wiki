@@ -105,6 +105,8 @@ Examples:
 - `[hover:show_text:Hello]`
 - `[hover:show_text:&#00aa00Hello]`
 
+To reset the hover event use `[hover]` example: `[hover:show_text:Hello]hover me![hover] normal text`
+
 ## Adventure Hex color
 
 `&#hex` example: `&#00f00`
