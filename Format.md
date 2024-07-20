@@ -107,6 +107,15 @@ Examples:
 
 To reset the hover event use `[hover]` example: `[hover:show_text:Hello]hover me![hover] normal text`
 
+### Insertion
+
+Text to insert into chat when Shift Clicked
+
+Examples:
+- `[insert:Hello]`
+
+To reset the insertion use `[insert]` example: `[insert:Hello]Shift Click for "hello"[insert] this does nothing`
+
 ## Adventure Hex color
 
 `&#hex` example: `&#00f00`
