@@ -41,7 +41,7 @@ To reset the color use `[color]` example: `[color:red]red[color] normal`
 
 #### Available colors
 
-- `minecraft`: [list](https://minecraft.fandom.com/wiki/Formatting_codes#Color_codes)
+- `minecraft`: [list](https://minecraft.wiki/w/Formatting_codes#Color_codes)
 - `css`: [list](https://www.w3schools.com/cssref/css_colors.php)
 
 If you would like to specify which color namespace you would like to use, use the `[color:<namespace>:<name>]` format, examples:
@@ -124,7 +124,7 @@ Can be disabled via `EnhancedLegacyText.Builder#adventureHex`
 
 ## Legacy formatting
 
-[The legacy codes](https://minecraft.fandom.com/wiki/Formatting_codes)
+[The legacy codes](https://minecraft.wiki/w/Formatting_codes)
 
 Normally when a color code is used formatting (bold, italics, etc.) is removed, this is configurable in EnhancedLegacyText and is **disabled by default**
 - Use `EnhancedLegacyText.Builder#colorResets` to return to the Vanilla behaviour of resetting after color changes
